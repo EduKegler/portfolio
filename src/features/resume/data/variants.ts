@@ -10,7 +10,7 @@ export type ResumeVariant = {
   data: ResumeData;
 };
 
-function defineVariant(slug: string, overrides: ResumeOverrides): ResumeVariant {
+export function defineVariant(slug: string, overrides: ResumeOverrides): ResumeVariant {
   return {
     slug,
     route: `/resume/${slug}`,
@@ -27,16 +27,3 @@ export const resumeDefaultVariant: ResumeVariant = {
   hashFileName: "cv.hash",
   data: resumeData,
 };
-
-// New variant: add an overrides file in ./variants and register it here.
-export const TAILORED_VARIANTS: ResumeVariant[] = [
-];
-
-export const RESUME_VARIANTS: ResumeVariant[] = [
-  resumeDefaultVariant,
-  ...TAILORED_VARIANTS,
-];
-
-export function findVariant(slug: string): ResumeVariant | undefined {
-  return RESUME_VARIANTS.find((variant) => variant.slug === slug);
-}
