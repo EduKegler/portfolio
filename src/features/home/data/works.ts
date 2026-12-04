@@ -64,7 +64,7 @@ export const works: Work[] = [
     years: "2021–2025",
     stack: ["React", "TypeScript", "i18n", "Amplitude"],
     note: "Shipped across Coinbase Help Center, Tracer and Commerce, with i18n and Amplitude analytics.",
-    outcome: "+0.45% cross-product engagement",
+    outcome: "Live in 3 Coinbase products",
     image: appSwitcher,
     alt: "Coinbase home with the app switcher menu open",
     orientation: "landscape",

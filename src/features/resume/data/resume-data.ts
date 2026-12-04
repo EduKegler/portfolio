@@ -32,9 +32,9 @@ export const resumeData: ResumeData = {
       bullets: [
         "Delivered the new home navigation in React Native end to end, nearly solo: RFC, design-system component, grid engine, skeleton loading, A/B experiment, feature flags and observability. Rolled it out to 100% of adult users.",
         "Ported a full web e-commerce product to the mobile app, covering purchase flow, logged-in area, OTP login with auth guard, signup, and identity verification.",
-        "Traced 3 of the top login errors to one bug in credential storage after password reset and shipped the fix. Found the cause of a biometric autologin failure by reading react-native-keychain internals.",
+        "Traced 3 of the top login errors to one bug, where a password reset did not update the saved credential, and shipped the fix. Found the cause of a biometric autologin failure by reading react-native-keychain internals.",
         "Cut AWS Lambda provisioned concurrency from 151 to 22 instances after finding paid capacity no service used, with a CDK rollout that kept a fallback in place.",
-        "Removed ~40% of an onboarding web app's codebase and upgraded all dependencies, clearing open CVEs.",
+        "Removed ~40% of an onboarding web app's codebase and upgraded all dependencies to patch known vulnerabilities (CVEs).",
       ],
     },
     {
@@ -46,7 +46,8 @@ export const resumeData: ResumeData = {
       stack: ["React", "TypeScript", "Next.js", "Zustand", "TanStack Query", "Storybook", "React Hook Form", "Zod", "Viem", "Privy", "Vitest", "WebSockets", "Amplitude", "Monorepo", "pnpm"],
       bullets: [
         "As the sole frontend engineer, built 5 trading products (AMM, CLOB, perpetuals, token launchpad and portfolio tracking) and took the frontend from zero to a public testnet with over 1 million users in under a year.",
-        "Built and owned the internal design system, with 20+ Storybook components. Used Zustand for client state, TanStack Query for server cache, and React Hook Form with Zod for form validation.",
+        "Built and owned the internal design system, with 20+ Storybook components.",
+        "Rebuilt the frontend in under 2 months when the product pivoted to a real-time perpetuals platform, behind an adapter layer that kept the UI independent of each blockchain SDK.",
         "Implemented wallet connectivity and authentication with Privy and Viem: wallet login, session handling and transaction flows across the platform.",
         "Built real-time portfolio and trading UIs on WebSocket streams for balances, PnL, open positions and order execution, and improved large-dataset rendering and Core Web Vitals on the live trading screens.",
         "Used Codex and Claude Code for scaffolding, refactors and tests across the monorepo. Reviewed the production changes and kept frontend test coverage above 90% with Vitest and React Testing Library.",
@@ -55,15 +56,15 @@ export const resumeData: ResumeData = {
     {
       company: "Coinbase",
       role: "Software Engineer, Frontend",
-      location: "San Francisco, CA, USA",
+      location: "Remote",
       period: "08/2021 - 03/2025",
       stack: ["React", "TypeScript", "GraphQL", "OAuth/OIDC", "Jest", "Vite", "Cypress", "React Testing Library", "Storybook", "i18n", "Feature Flags", "Datadog", "Amplitude", "Turborepo", "Monorepo"],
       bullets: [
         "Built accessible (WCAG), responsive, cross-browser sign-in flows used by 200,000 people a day, with OAuth for Apple, Google and Ethereum wallets.",
-        "Shipped the App Switcher across Coinbase Help Center, Tracer and Commerce with i18n and Amplitude analytics. Cross-product engagement among retail web users rose 0.45%.",
+        "Shipped the App Switcher across Coinbase Help Center, Tracer and Commerce with i18n and Amplitude analytics.",
         "Led Unified Signup 2.0, A/B testing Apple and Google sign-in and sign-up flows behind feature flags. Sign-up conversion rose 35%.",
         "Improved Core Web Vitals in the main authentication flows and cut their load time by 20% with rendering and caching changes.",
-        "Reviewed code and wrote RFCs across a Turborepo monorepo, and interviewed frontend engineering candidates.",
+        "Mentored a mid-level engineer, reviewed code and wrote RFCs across a Turborepo monorepo, and interviewed frontend engineering candidates. Updated Go back-end endpoints when a feature needed them.",
       ],
     },
     {
@@ -74,7 +75,8 @@ export const resumeData: ResumeData = {
       stack: ["React", "TypeScript", "GraphQL", "JavaScript", "Storybook"],
       bullets: [
         "Developed and maintained a real estate platform in React, TypeScript and GraphQL, used by 3,000 people.",
-        "Designed and built an internal design system shared by 3 platforms, responsive and cross-browser. Also worked on the redesign of the main website.",
+        "Designed and built an internal design system shared by 3 platforms, responsive and cross-browser.",
+        "Worked directly with the client's CEO and CTO to turn their requests into sprint tasks.",
         "Implemented an automated invoice generation system for transaction participants, replacing a manual process for every transaction.",
       ],
     },
@@ -98,7 +100,7 @@ export const resumeData: ResumeData = {
     },
     {
       label: "API/Backend",
-      items: ["GraphQL", "Node.js", "REST APIs", "WebSockets"],
+      items: ["Node.js", "NestJS", "GraphQL", "REST APIs", "WebSockets", "PostgreSQL"],
     },
     {
       label: "Auth/Identity",
@@ -106,7 +108,7 @@ export const resumeData: ResumeData = {
     },
     {
       label: "Architecture",
-      items: ["Design Systems", "Accessibility (WCAG)", "SSR/SSG", "Caching Strategies", "Internationalization (i18n)", "Feature Flags", "RFC Authoring"],
+      items: ["Design Systems", "Accessibility (WCAG)", "SSR/SSG", "SEO", "Caching Strategies", "Internationalization (i18n)", "Feature Flags", "RFC Authoring"],
     },
     {
       label: "Quality & Observability",
@@ -114,7 +116,7 @@ export const resumeData: ResumeData = {
     },
     {
       label: "Delivery",
-      items: ["CI/CD", "GitHub Actions", "GitLab CI", "Vercel", "Monorepo", "Turborepo", "pnpm"],
+      items: ["Code Reviews", "Mentoring", "CI/CD", "GitHub Actions", "GitLab CI", "Vercel", "Monorepo", "Turborepo", "pnpm"],
     },
     {
       label: "AI Tools",
