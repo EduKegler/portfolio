@@ -133,5 +133,5 @@ export const resumeData: ResumeData = {
       location: "Brazil",
     },
   ],
-  languages: "Portuguese (Native), English (Advanced)",
+  languages: "Portuguese (Native), English (Fluent, full professional proficiency)",
 };
