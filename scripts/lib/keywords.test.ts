@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   compareKeywords,
+  DEFAULT_KEYWORDS,
   findKeywords,
   mergeKeywords,
   type Keyword,
@@ -78,5 +79,42 @@ describe("mergeKeywords", () => {
       "Privy",
       "Viem",
     ]);
+  });
+});
+
+describe("DEFAULT_KEYWORDS concepts", () => {
+  it("finds front-end concepts written as phrases", () => {
+    const job =
+      "Deep work with React Hooks, state management and component-based architecture. Responsive, customer-facing eCommerce apps with checkout, cross-browser compatibility and JSON data.";
+    expect(findKeywords(job, DEFAULT_KEYWORDS)).toEqual(
+      expect.arrayContaining([
+        "React Hooks",
+        "State Management",
+        "Component-based Architecture",
+        "Responsive Design",
+        "Customer-facing",
+        "E-commerce",
+        "Checkout",
+        "Cross-browser",
+        "JSON",
+      ]),
+    );
+  });
+
+  it("treats spelling variants of a concept as the same keyword", () => {
+    const result = compareKeywords(
+      "eCommerce booking engine, wire-frames, sprint planning",
+      "Built an e-commerce app from wireframes, with reservations, in sprints",
+      DEFAULT_KEYWORDS,
+    );
+    expect(result.missing).toEqual([]);
+    expect(result.matched).toEqual(
+      expect.arrayContaining([
+        "E-commerce",
+        "Booking & Reservations",
+        "Wireframes",
+        "Sprint Planning",
+      ]),
+    );
   });
 });

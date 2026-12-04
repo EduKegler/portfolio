@@ -9,9 +9,11 @@ import {
   mergeKeywords,
 } from "./lib/keywords";
 import { computeVariantHash, findVariant, getVariantPaths } from "./lib/paths";
+import { findPhraseHints } from "./lib/phrases";
 
 // Usage: pnpm match:jd <variant-slug> <job-description-file>
-// Compares the keywords of a job description with the variant's PDF text.
+// Compares the keywords of a job description with the variant's PDF text,
+// then lists job phrases the PDF lacks as unscored hints.
 
 function resumeTerms(data: ResumeData): string[] {
   return [
@@ -80,6 +82,11 @@ async function main(): Promise<void> {
   );
   console.log(
     `\nMissing everywhere (add only if it is true, check profile/HISTORY.md): ${missingEverywhere.join(", ") || "none"}`,
+  );
+
+  const hints = findPhraseHints(jobText, cvText);
+  console.log(
+    `\nJob phrases not in the PDF (not scored; check by hand, many are ad copy): ${hints.join(", ") || "none"}`,
   );
 }
 
