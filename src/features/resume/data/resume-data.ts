@@ -28,13 +28,13 @@ export const resumeData: ResumeData = {
       role: "Senior Software Engineer",
       location: "Remote",
       period: "05/2026 - Present",
-      stack: ["React Native", "TypeScript", "React", "Next.js", "Feature Flags", "PostHog", "Datadog", "AWS Lambda", "AWS CDK", "GitLab CI"],
+      stack: ["React Native", "TypeScript", "React", "Next.js", "NestJS", "AWS SNS/SQS", "Feature Flags", "PostHog", "Datadog", "AWS Lambda", "AWS CDK", "GitLab CI"],
       bullets: [
+        "Built an event-driven rewards service solo in NestJS on AWS SNS/SQS, from the RFC (5 architectures, reviewed by 16 engineers) to production in 10 days, with an outbox, dead-letter queues, SLOs and alerting.",
         "Delivered the new home navigation in React Native end to end, nearly solo: RFC, design-system component, grid engine, skeleton loading, A/B experiment, feature flags and observability. Rolled it out to 100% of adult users.",
         "Ported a full web e-commerce product to the mobile app, covering purchase flow, logged-in area, OTP login with auth guard, signup, and identity verification.",
         "Traced 3 of the top login errors to one bug, where a password reset did not update the saved credential, and shipped the fix. Found the cause of a biometric autologin failure by reading react-native-keychain internals.",
         "Cut AWS Lambda provisioned concurrency from 151 to 22 instances after finding paid capacity no service used, with a CDK rollout that kept a fallback in place.",
-        "Removed ~40% of an onboarding web app's codebase and upgraded all dependencies to patch known vulnerabilities (CVEs).",
       ],
     },
     {
