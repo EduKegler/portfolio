@@ -30,7 +30,7 @@ export const resumeData: ResumeData = {
       period: "05/2026 - Present",
       stack: ["React Native", "TypeScript", "React", "Next.js", "NestJS", "AWS SNS/SQS", "Feature Flags", "PostHog", "Datadog", "AWS Lambda", "AWS CDK", "GitLab CI"],
       bullets: [
-        "Wrote the RFC for an event-driven rewards service and led its review with 16 engineers, then built the service solo in NestJS on AWS SNS/SQS and deployed it to production in 10 days.",
+        "Wrote the RFC for an event-driven rewards service fed by events from other teams' services, then built it solo in NestJS on AWS SNS/SQS and deployed it to production in 10 days.",
         "Delivered the new home navigation in React Native end to end, nearly solo: RFC, design-system component, grid engine, skeleton loading, A/B experiment, feature flags and observability. Rolled it out to 100% of adult users.",
         "Ported a full web e-commerce product to the mobile app, covering purchase flow, logged-in area, OTP login with auth guard, signup, and identity verification.",
         "Traced 3 of the top login errors to one bug, where a password reset did not update the saved credential, and shipped the fix. Found the cause of a biometric autologin failure by reading react-native-keychain internals.",
