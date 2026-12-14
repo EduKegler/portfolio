@@ -106,7 +106,13 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="mt-20 text-[13px] text-level3 lg:mt-24">© {resumeData.name}</footer>
+      <footer className="mt-20 flex flex-wrap gap-x-6 gap-y-2 text-[13px] text-level3 lg:mt-24">
+        <span>© {resumeData.name}</span>
+        <span>
+          I also make <a href="https://flatbots.kegler.dev/" className={textLink}>Flatbots</a>, a robot-crushing game
+          for Android.
+        </span>
+      </footer>
     </div>
   );
 }
