@@ -32,7 +32,7 @@ export const resumeData: ResumeData = {
       bullets: [
         "Wrote the RFC for an event-driven rewards service fed by events from other teams' services, then built it solo in NestJS on AWS SNS/SQS and deployed it to production in 10 days.",
         "Delivered the new home navigation in React Native end to end, nearly solo: RFC, design-system component, grid engine, skeleton loading, A/B experiment, feature flags and observability. Rolled it out to 100% of adult users.",
-        "Ported a full web e-commerce product to the mobile app, covering purchase flow, logged-in area, OTP login with auth guard, signup, and identity verification.",
+        "Built the purchase and checkout flow for NG Pack Web, a Next.js site offering an in-app product to people without an NG.cash account. Adapted the entire site for mobile, including signup, OTP login, identity verification and the logged-in area.",
         "Traced 3 of the top login errors to one bug, where a password reset did not update the saved credential, and shipped the fix. Found the cause of a biometric autologin failure by reading react-native-keychain internals.",
         "Cut AWS Lambda provisioned concurrency from 151 to 22 instances after finding paid capacity no service used, with a CDK rollout that kept a fallback in place.",
       ],
