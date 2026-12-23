@@ -20,7 +20,7 @@ export const resumeData: ResumeData = {
     },
   },
   summary:
-    "Senior Frontend Engineer (8 years) specializing in authentication/onboarding and real-time trading interfaces. At Coinbase, raised sign-up conversion by 35% and cut auth flow load time by 20%. At Liquid Labs, was the sole frontend engineer on a wallet-connected DeFi trading app (AMM, CLOB, perps) that reached a public testnet with over 1 million users.",
+    "Senior frontend engineer with 8 years of experience, focused on sign-up, identity and real-time trading interfaces. At Coinbase, raised sign-up conversion by 35% and cut auth flow load time by 20%. At Liquid Labs, was the sole frontend engineer on a DeFi trading app that reached a public testnet with over 1 million users.",
   jobs: [
     {
       company: "NG.cash",
@@ -28,11 +28,11 @@ export const resumeData: ResumeData = {
       role: "Senior Software Engineer",
       location: "Remote",
       period: "05/2026 - Present",
-      stack: ["React Native", "TypeScript", "React", "Next.js", "NestJS", "AWS SNS/SQS", "Feature Flags", "PostHog", "Datadog", "AWS Lambda", "AWS CDK", "GitLab CI"],
+      stack: ["TypeScript", "React", "Next.js", "React Native", "NestJS", "AWS SNS/SQS", "Feature Flags", "PostHog", "Datadog", "AWS Lambda", "AWS CDK", "GitLab CI"],
       bullets: [
-        "Wrote the RFC for an event-driven rewards service fed by events from other teams' services, then built it solo in NestJS on AWS SNS/SQS and deployed it to production in 10 days.",
+        "Built the Next.js checkout flow for NG Pack Web, so people without an NG.cash account could buy an in-app product. Adapted the entire site for mobile, including sign-up, OTP login and identity verification.",
+        "Compared five architectures for an event-driven rewards service and wrote the RFC. Then built it solo in NestJS on AWS SNS/SQS and deployed it to production in 10 days.",
         "Delivered the new home navigation in React Native end to end, nearly solo: RFC, design-system component, grid engine, skeleton loading, A/B experiment, feature flags and observability. Rolled it out to 100% of adult users.",
-        "Built the purchase and checkout flow for NG Pack Web, a Next.js site offering an in-app product to people without an NG.cash account. Adapted the entire site for mobile, including signup, OTP login, identity verification and the logged-in area.",
         "Traced 3 of the top login errors to one bug, where a password reset did not update the saved credential, and shipped the fix. Found the cause of a biometric autologin failure by reading react-native-keychain internals.",
         "Cut AWS Lambda provisioned concurrency from 151 to 22 instances after finding paid capacity no service used, with a CDK rollout that kept a fallback in place.",
       ],
@@ -47,10 +47,10 @@ export const resumeData: ResumeData = {
       bullets: [
         "As the sole frontend engineer, built 5 trading products (AMM, CLOB, perpetuals, token launchpad and portfolio tracking) and took the frontend from zero to a public testnet with over 1 million users in under a year.",
         "Built and owned the internal design system, with 20+ Storybook components.",
-        "Rebuilt the frontend in under 2 months when the product pivoted to a real-time perpetuals platform, behind an adapter layer that kept the UI independent of each blockchain SDK.",
+        "Rebuilt the frontend in under 2 months when the product pivoted to real-time perpetuals. Adapters let one frontend run on two blockchains, at the cost of more mapping code to maintain.",
         "Implemented wallet connectivity and authentication with Privy and Viem: wallet login, session handling and transaction flows across the platform.",
         "Built real-time portfolio and trading UIs on WebSocket streams for balances, PnL, open positions and order execution, and improved large-dataset rendering and Core Web Vitals on the live trading screens.",
-        "Used Codex and Claude Code for scaffolding, refactors and tests across the monorepo. Reviewed the production changes and kept frontend test coverage above 90% with Vitest and React Testing Library.",
+        "Made the design decisions and reviewed the production changes, using Codex and Claude Code for scaffolding, refactors and tests. Kept frontend test coverage above 90% with Vitest.",
       ],
     },
     {
@@ -60,10 +60,10 @@ export const resumeData: ResumeData = {
       period: "08/2021 - 03/2025",
       stack: ["React", "TypeScript", "GraphQL", "OAuth/OIDC", "Jest", "Vite", "Cypress", "React Testing Library", "Storybook", "i18n", "Feature Flags", "Datadog", "Amplitude", "Turborepo", "Monorepo"],
       bullets: [
+        "Led Unified Signup 2.0, a sign-up redesign that raised conversion by 35%. A/B tested Apple and Google sign-in and sign-up flows behind feature flags.",
         "Built accessible (WCAG), responsive, cross-browser sign-in flows used by 200,000 people a day, with OAuth for Apple, Google and Ethereum wallets.",
         "Shipped the App Switcher across Coinbase Help Center, Tracer and Commerce with i18n and Amplitude analytics.",
-        "Led Unified Signup 2.0, A/B testing Apple and Google sign-in and sign-up flows behind feature flags. Sign-up conversion rose 35%.",
-        "Improved Core Web Vitals in the main authentication flows and cut their load time by 20% with rendering and caching changes.",
+        "Cut load time by 20% in the main authentication flows by caching server requests, deferring non-critical scripts and moving heavy work to web workers.",
         "Mentored a mid-level engineer, reviewed code and wrote RFCs across a Turborepo monorepo, and interviewed frontend engineering candidates. Updated Go back-end endpoints when a feature needed them.",
       ],
     },
