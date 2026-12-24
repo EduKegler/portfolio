@@ -112,6 +112,10 @@ export default function Home() {
           I also make <a href="https://flatbots.kegler.dev/" className={textLink}>Flatbots</a>, a robot-crushing game
           for Android.
         </span>
+        <span>
+          And Mainline Prep, a{" "}
+          <a href="https://mainline.kegler.dev/" className={textLink}>Texas Class D water operator exam prep</a> course.
+        </span>
       </footer>
     </div>
   );
