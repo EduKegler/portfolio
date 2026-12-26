@@ -37,7 +37,7 @@ The job title stays "Senior Frontend Engineer", identical on the site, base CV a
 - Everything shown must be true and match the CV data. Numbers come only from the CV data.
 - Nothing from NG.cash beyond what fits a public CV: no code, screenshots, internal metrics, tickets or architecture.
 - Coinbase and Liquid Labs work is shown through the existing screenshots in `src/assets/projects` and public facts only.
-- Personal projects (RangeDeck, Daylog, breaker) stay on GitHub and do not appear on the site. The two exceptions each get one line in the home's footer and are not in the CV: Flatbots, Eduardo's game on Google Play (flatbots.kegler.dev, Eduardo, 2026-12-14), and Mainline Prep, Eduardo's exam prep course for Texas water operators (mainline.kegler.dev, Eduardo, 2026-12-24).
+- Personal projects (RangeDeck, Daylog, breaker) stay on GitHub and do not appear on the site. The three exceptions each get one line in the home's footer and are not in the CV: Flatbots, Eduardo's game on Google Play (flatbots.kegler.dev, Eduardo, 2026-12-14), Mainline Prep, Eduardo's exam prep course for Texas water operators (mainline.kegler.dev, Eduardo, 2026-12-24), and Tape, live order books from four crypto venues (tape.kegler.dev, 2026-12-26).
 - Copy is in English.
 
 ## Brand Commitments
