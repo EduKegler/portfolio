@@ -8,4 +8,4 @@
 
 - [Flatbots](https://flatbots.kegler.dev/): a robot-crushing game for Android
 - [Mainline Prep](https://mainline.kegler.dev/): a Texas Class D water operator exam prep course
-- [Tape](https://tape.kegler.dev/hyperliquid/BTC): live order books from four crypto venues
+- [Tape](https://tape.kegler.dev/): live order books from four crypto venues
