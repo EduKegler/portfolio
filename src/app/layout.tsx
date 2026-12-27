@@ -45,7 +45,6 @@ const jsonLd = {
       jobTitle: "Senior Frontend Engineer",
       url: "https://kegler.dev",
       email: "eduardokegler1@gmail.com",
-      image: "https://kegler.dev/opengraph-image",
       sameAs: [
         "https://www.linkedin.com/in/eduardokegler/",
         "https://github.com/EduKegler",
