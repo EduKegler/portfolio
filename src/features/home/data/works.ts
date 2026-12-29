@@ -84,7 +84,7 @@ export const works: Work[] = [
 ];
 
 export const highlightsByCompany: Record<string, string[]> = {
-  "NG.cash": ["151 → 22 Lambda instances", "~40% of an onboarding app's code removed"],
+  "NG.cash": ["151 → 22 Lambda instances", "Rewards service live in 10 days"],
   "Liquid Labs": ["1M+ testnet users", "5 trading products"],
   Coinbase: ["+35% sign-up conversion", "20% faster auth load"],
   Tech6: ["3,000 users", "Design system for 3 platforms"],
