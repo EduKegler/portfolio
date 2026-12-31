@@ -114,7 +114,7 @@ export default function Home() {
         </span>
         <span>
           And Mainline Prep, a{" "}
-          <a href="https://mainline.kegler.dev/" className={textLink}>Texas Class D water operator exam prep</a> course.
+          <a href="https://mainlineprep.com/" className={textLink}>Texas Class D water operator exam prep</a> course.
         </span>
         <span>
           <a href="https://tape.kegler.dev/" className={textLink}>Tape</a> shows live order books from
