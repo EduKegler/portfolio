@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/cv.pdf", "/cv-*.pdf"],
       },
     ],
-    sitemap: "https://kegler.dev/sitemap.xml",
+    sitemap: "https://eduardo.kegler.dev/sitemap.xml",
   };
 }

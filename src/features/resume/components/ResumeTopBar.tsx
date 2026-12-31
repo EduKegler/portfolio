@@ -12,7 +12,7 @@ export default function ResumeTopBar({ pdfHref, downloadName }: ResumeTopBarProp
   return (
     <nav aria-label="Resume" className={styles.toolbar}>
       <Link href="/" className={clsx(styles.homeLink, styles.noPrint)}>
-        kegler.dev
+        eduardo.kegler.dev
       </Link>
       <div className={clsx(styles.toolbarActions, styles.noPrint)}>
         <a href={pdfHref} download={downloadName} className={styles.downloadButton}>

@@ -17,7 +17,7 @@ Both scan quickly. Their job is to confirm the CV is real and decide whether to 
 
 ## Product Purpose
 
-kegler.dev is the public home of Eduardo Kegler's work and CV. It exists to confirm, not to be discovered: a visitor who already has the link should leave convinced the claims are real and know how to reach him. Success is a visitor who checks the site and then replies, books a call, or moves him forward in a process.
+eduardo.kegler.dev is the public home of Eduardo Kegler's work and CV. It exists to confirm, not to be discovered: a visitor who already has the link should leave convinced the claims are real and know how to reach him. Success is a visitor who checks the site and then replies, books a call, or moves him forward in a process.
 
 ## Positioning
 
@@ -42,7 +42,7 @@ The job title stays "Senior Frontend Engineer", identical on the site, base CV a
 
 ## Brand Commitments
 
-- Name: Eduardo Kegler. Domain: kegler.dev. GitHub: EduKegler.
+- Name: Eduardo Kegler. Domain: eduardo.kegler.dev. The root kegler.dev is the page of the company, Kegler, in the kegler-site project (Eduardo, 2026-12-31). GitHub: EduKegler.
 - Voice: first person, short and plain, facts and numbers over adjectives. No buzzwords such as "passionate" or "driving innovation".
 
 ## Evidence on Hand

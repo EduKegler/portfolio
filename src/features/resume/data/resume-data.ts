@@ -15,8 +15,8 @@ export const resumeData: ResumeData = {
       url: "https://github.com/EduKegler",
     },
     portfolio: {
-      label: "kegler.dev",
-      url: "https://kegler.dev/",
+      label: "eduardo.kegler.dev",
+      url: "https://eduardo.kegler.dev/",
     },
   },
   summary:

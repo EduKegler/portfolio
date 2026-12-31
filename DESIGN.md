@@ -1,5 +1,5 @@
 ---
-name: kegler.dev
+name: eduardo.kegler.dev
 description: A small exhibition of shipped products, each a framed screen with an identical museum label.
 colors:
   level1: "#2f314c"
@@ -100,7 +100,7 @@ components:
     textColor: "{colors.ink}"
 ---
 
-# Design System: kegler.dev
+# Design System: eduardo.kegler.dev
 
 ## Overview
 

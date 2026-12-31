@@ -1,6 +1,6 @@
-# kegler.dev
+# eduardo.kegler.dev
 
-Source of [kegler.dev](https://kegler.dev), the portfolio and CV of Eduardo Kegler, Senior Frontend Engineer.
+Source of [eduardo.kegler.dev](https://eduardo.kegler.dev), the portfolio and CV of Eduardo Kegler, Senior Frontend Engineer.
 
 The site and the CV PDF come from the same data in `src/features/resume/data/resume-data.ts`. `pnpm build:cv` renders the PDF with Puppeteer, and `pnpm check:cv` fails when the data changed without a new PDF.
 

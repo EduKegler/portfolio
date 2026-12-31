@@ -5,7 +5,7 @@ import Providers from "@/components/common/Providers";
 import SkipNavigation from "@/components/common/SkipNavigation";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://kegler.dev"),
+  metadataBase: new URL("https://eduardo.kegler.dev"),
   title: "Eduardo Kegler, Senior Frontend Engineer",
   description:
     "Senior Frontend Engineer. Trading products, auth flows and design systems in React, TypeScript and Next.js.",
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
     title: "Eduardo Kegler, Senior Frontend Engineer",
     description:
       "Senior Frontend Engineer. Trading products, auth flows and design systems in React, TypeScript and Next.js.",
-    url: "https://kegler.dev",
-    siteName: "Eduardo Kegler Portfolio",
+    url: "https://eduardo.kegler.dev",
+    siteName: "Eduardo Kegler",
     type: "website",
   },
   twitter: {
@@ -43,7 +43,7 @@ const jsonLd = {
       "@type": "Person",
       name: "Eduardo Kegler",
       jobTitle: "Senior Frontend Engineer",
-      url: "https://kegler.dev",
+      url: "https://eduardo.kegler.dev",
       email: "eduardokegler1@gmail.com",
       sameAs: [
         "https://www.linkedin.com/in/eduardokegler/",
@@ -52,8 +52,8 @@ const jsonLd = {
     },
     {
       "@type": "WebSite",
-      name: "Eduardo Kegler Portfolio",
-      url: "https://kegler.dev",
+      name: "Eduardo Kegler",
+      url: "https://eduardo.kegler.dev",
       description:
         "Senior Frontend Engineer. Trading products, auth flows and design systems in React, TypeScript and Next.js.",
     },
